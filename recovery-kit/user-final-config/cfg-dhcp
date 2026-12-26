@@ -79,14 +79,14 @@ config odhcpd 'odhcpd'
 	option hostsdir '/tmp/hosts'
 
 config host
-	option name 'PC-Mohuanzun'
+	option name '<PC-HOSTNAME-REDACTED>'
 	option ip '10.27.78.121'
 	option mac '8c:16:45:8b:dc:93'
 
 config host
-	option name 'iQOO-Neo10-Pro'
-	option ip '10.27.78.107'
-	option mac '46:d7:95:f4:33:48'
+	option name '<HOSTNAME-REDACTED>'
+	option ip '<LAN-IP-REDACTED>'
+	option mac '<DEVICE-MAC-REDACTED>'
 
 config host
 	option name 'vivo-S16'

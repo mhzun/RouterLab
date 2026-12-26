@@ -17,7 +17,7 @@
 ## WAN MAC 伪装现状(2026-11-21 确认,未改动)
 
 - 配置位置:`/etc/config/network` 的 `wan` 段(**LuCI 界面里找不到是正常的**——你这版 snapshot 固件隐藏了这个字段)
-- 当前:`macaddr <WAN-MAC-REDACTED>` + `hostname iQOO-Neo10-Pro` + `vendorclass MSFT 5.0`(伪装成 iQOO 手机直连)
+- 当前:`macaddr <WAN-MAC-REDACTED>` + `hostname <HOSTNAME-REDACTED>` + `vendorclass MSFT 5.0`(伪装成 iQOO 手机直连)
 - 若以后要换 MAC,喊我改,需要同时更新 `clientid`(=01+新MAC去冒号)保持伪装一致
 
 ## 2026-11-21 性能修复(勿动)

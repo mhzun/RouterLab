@@ -25,7 +25,7 @@ recovery-kit/
 ├── king16-custom-files.tar.gz   上面 king16/ 的原始打包
 ├── user-final-config/           用户刷机前的个人最终态(含隐私,勿发布)
 │   ├── cfg-wireless             5G SSID KING / 密码 <WIFI-KEY-REDACTED>,2.4G radio0 禁用(必须保持禁用!)
-│   ├── cfg-network              WAN 伪装四件套:MAC <WAN-MAC-REDACTED> / iQOO-Neo10-Pro / clientid / vendorclass + LAN 10.27.78.1
+│   ├── cfg-network              WAN 伪装四件套:MAC <WAN-MAC-REDACTED> / <HOSTNAME-REDACTED> / clientid / vendorclass + LAN 10.27.78.1
 │   ├── cfg-dhcp                 DHCP + 33 条域名屏蔽(list server)
 │   ├── 10-ttl.nft / rc.local / sysctl.conf / ksmbd / fstab …
 │   ├── luci_commands            ⚠️ 5 命令旧版采集;**恢复时用 king16/etc/config/luci_commands(7 命令,含两个屏蔽开关)为准**
