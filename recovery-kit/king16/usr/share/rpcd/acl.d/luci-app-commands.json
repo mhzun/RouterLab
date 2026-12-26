@@ -1,0 +1,14 @@
+{
+	"luci-app-commands": {
+		"description": "Grant UCI and exec access for luci-app-commands",
+		"read": {
+			"uci": [ "luci", "luci_commands" ],
+			"file": {
+				"/bin/sh": [ "exec" ]
+			}
+		},
+		"write": {
+			"uci": [ "luci", "luci_commands" ]
+		}
+	}
+}

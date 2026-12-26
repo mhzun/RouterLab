@@ -1,0 +1,16 @@
+{
+	"luci-app-wifitimer": {
+		"description": "Grant crontab access for WiFi timer settings",
+		"read": {
+			"file": {
+				"/etc/crontabs/root": [ "read" ]
+			}
+		},
+		"write": {
+			"file": {
+				"/etc/crontabs/root": [ "write" ],
+				"/etc/init.d/cron": [ "exec" ]
+			}
+		}
+	}
+}

@@ -1,0 +1,24 @@
+config command
+	option name '在线设备'
+	option command 'cat /tmp/dhcp.leases'
+	option description '当前 DHCP 租约(IP / MAC / 主机名)'
+
+config command
+	option name '网络状态'
+	option command 'ip -4 addr show | grep -E "inet |^[0-9]+:"; echo; ip route'
+	option description '接口 IP 与路由表'
+
+config command
+	option name '磁盘和内存'
+	option command 'df -h | grep -vE "proc|sysfs"; echo; free -m'
+	option description '存储占用与内存使用'
+
+config command
+	option name '最近日志'
+	option command 'logread | tail -40'
+	option description '最后 40 行系统日志'
+
+config command
+	option name 'DNS 测试'
+	option command 'nslookup www.baidu.com 127.0.0.1 2>&1 | tail -5'
+	option description '通过本地 dnsmasq 解析普通域名'

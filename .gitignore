@@ -1,0 +1,30 @@
+# private keys & certificates — never commit
+*.pem
+*.cer
+*.key
+# firmware images & backups
+firmware/
+**/firmware/
+# flash logs
+flash-*.log
+# MAC-rewriting scripts & doc (dual-use, keep local)
+campus-optimize.cmd
+set-mac.sh
+set-base-mac.sh
+USB与MAC改写说明.md
+# internal AI handoff doc
+05-完整交接给下一个AI.md
+.workbuddy-ai/
+
+# personal profile & WiFi PSK / device identity configs — never commit (2026-12-26 audit)
+my-profile.txt
+**/config/wireless
+**/cfg-wireless
+**/config/network
+**/cfg-network
+# binary packages
+zhpkgs/
+*.apk
+
+# compressed config bundles (may embed PSK configs)
+*.tar.gz

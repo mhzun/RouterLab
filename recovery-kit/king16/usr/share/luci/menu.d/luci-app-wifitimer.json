@@ -1,0 +1,13 @@
+{
+	"admin/system/wifitimer": {
+		"title": "WiFi 定时开关",
+		"order": 78,
+		"action": {
+			"type": "view",
+			"path": "wifitimer"
+		},
+		"depends": {
+			"acl": [ "luci-app-wifitimer" ]
+		}
+	}
+}

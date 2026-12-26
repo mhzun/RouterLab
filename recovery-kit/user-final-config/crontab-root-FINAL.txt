@@ -1,0 +1,4 @@
+0 4 * * 0 /sbin/reboot
+30 12 * * * /usr/sbin/ntpd -n -q -p 0.openwrt.pool.ntp.org -p 1.openwrt.pool.ntp.org
+30 23 * * 1,2,3,4,0 /sbin/wifi down
+30 6 * * 2,3,4,5,1 /sbin/wifi up

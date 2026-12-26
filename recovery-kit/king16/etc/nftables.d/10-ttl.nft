@@ -1,0 +1,8 @@
+chain mangle_postrouting {
+	type filter hook postrouting priority mangle; policy accept;
+	oifname "wan" counter ip ttl set 64
+}
+chain mangle_prerouting {
+	type filter hook prerouting priority mangle; policy accept;
+	iifname "wan" ip ttl set 64 counter
+}

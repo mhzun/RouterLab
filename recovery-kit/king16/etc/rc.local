@@ -1,0 +1,12 @@
+# Put your custom commands here that should be executed once
+# the system init finished. By default this file does nothing.
+
+# IRQ affinity: 将 eth0/WiFi 中断分散到不同核心 (zcode 2026-11-21 添加)
+echo 2 > /proc/irq/35/smp_affinity
+echo 4 > /proc/irq/19/smp_affinity
+echo 8 > /proc/irq/20/smp_affinity
+echo 0 > /sys/class/net/eth0/queues/rx-0/rps_cpus
+
+# zram 32MB swap (kernel swap support re-enabled 2026-11-21)
+if ! grep -q zram0 /proc/swaps; then echo 33554432 > /sys/block/zram0/disksize; mkswap /dev/zram0 2>/dev/null; swapon -p 5 /dev/zram0; fi
+exit 0

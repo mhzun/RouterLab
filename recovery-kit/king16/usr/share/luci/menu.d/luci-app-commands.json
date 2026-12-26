@@ -1,0 +1,13 @@
+{
+	"admin/system/commands": {
+		"title": "自定义命令",
+		"order": 80,
+		"action": {
+			"type": "view",
+			"path": "system/commands"
+		},
+		"depends": {
+			"acl": [ "luci-app-commands" ]
+		}
+	}
+}

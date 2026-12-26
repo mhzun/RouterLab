@@ -1,0 +1,14 @@
+{
+	"luci-app-ua2f": {
+		"description": "Grant UCI and exec access for UA2F settings",
+		"read": {
+			"uci": [ "ua2f" ]
+		},
+		"write": {
+			"uci": [ "ua2f" ],
+			"file": {
+				"/etc/init.d/ua2f": [ "exec" ]
+			}
+		}
+	}
+}

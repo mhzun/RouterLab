@@ -1,0 +1,11 @@
+{
+	"luci-app-wanmasking": {
+		"description": "Grant UCI access for WAN masking settings",
+		"read": {
+			"uci": [ "network" ]
+		},
+		"write": {
+			"uci": [ "network" ]
+		}
+	}
+}

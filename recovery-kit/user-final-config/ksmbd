@@ -1,0 +1,14 @@
+
+config globals
+	option workgroup 'WORKGROUP'
+	option description 'Ksmbd on OpenWrt'
+
+config share
+	option name 'usb'
+	option path '/mnt/sda1'
+	option read_only 'no'
+	option guest_ok 'no'
+	option users 'root'
+	option create_mask '0644'
+	option dir_mask '0755'
+
